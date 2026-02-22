@@ -1,0 +1,47 @@
+# Core Deep Learning and Machine Learning
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.21.0
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# Computer Vision and Image Processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# Data Processing and Analysis
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0  # For Excel file processing
+
+# Visualization and Plotting
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Model Architectures and Utilities
+timm>=0.9.0  # For Xception and other models
+torchmetrics>=0.11.0
+
+# Keras and TensorFlow (for Places365 VGG16 models)
+tensorflow>=2.13.0
+keras>=2.13.0
+keras-applications>=1.0.8
+
+# Web Requests and API Calls
+requests>=2.31.0
+
+# Standard Library (included for completeness - already in Python)
+# os
+# time
+# logging
+# urllib
+# warnings
+# re
+
+# Development and Jupyter (optional but recommended)
+jupyter>=1.0.0
+notebook>=6.5.0
+ipykernel>=6.25.0
+
+# Additional utilities
+tqdm>=4.65.0  # Progress bars (commonly used in ML training)

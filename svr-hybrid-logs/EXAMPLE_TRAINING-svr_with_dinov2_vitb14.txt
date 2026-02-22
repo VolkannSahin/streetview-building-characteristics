@@ -1,0 +1,13 @@
+2025-03-11 16:05:43,604 - INFO - Training samples: 2632
+2025-03-11 16:05:43,604 - INFO - Validation samples: 329
+2025-03-11 16:05:43,604 - INFO - Test samples: 330
+2025-03-11 16:05:43,605 - INFO - Using device: cpu
+2025-03-11 16:08:35,695 - INFO - SVR with C=0.1, Validation MAE: 21.19 years
+2025-03-11 16:08:36,894 - INFO - SVR with C=1, Validation MAE: 18.71 years
+2025-03-11 16:08:38,079 - INFO - SVR with C=10, Validation MAE: 15.94 years
+2025-03-11 16:08:39,395 - INFO - SVR with C=100, Validation MAE: 15.45 years
+2025-03-11 16:08:40,729 - INFO - SVR with C=1000, Validation MAE: 15.50 years
+2025-03-11 16:08:42,059 - INFO - SVR with C=10000, Validation MAE: 15.50 years
+2025-03-11 16:08:43,398 - INFO - SVR with C=100000, Validation MAE: 15.50 years
+2025-03-11 16:08:43,398 - INFO - Best Model Selected (C=100) with Validation MAE: 15.45 years
+2025-03-11 16:08:43,633 - INFO - Final Test MAE: 16.90 years

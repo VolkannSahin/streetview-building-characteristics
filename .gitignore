@@ -1,0 +1,15 @@
+additional-storey-data*/
+.DS_STORE
+__pycache__/
+code/helper_functions/
+code/kaggle_colab_training_scripts_and_models/
+train-weights/
+SVR-Hybrid-logs-weights/SVR-DenseNet116
+SVR-Hybrid-logs-weights/SVR-DINOv2B-%40t
+plots/
+data/
+
+
+svm-with-sift-btype-logs-weights/
+
+*xlsx

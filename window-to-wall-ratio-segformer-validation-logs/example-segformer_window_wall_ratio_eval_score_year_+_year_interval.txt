@@ -1,0 +1,528 @@
+=== Year Interval Error Analysis ===
+2025-06-08 19:34:33,024 - INFO - Year Interval 1860-1918:
+2025-06-08 19:34:33,024 - INFO -   Samples: 36
+2025-06-08 19:34:33,024 - INFO -   Mean Actual WWR: 0.0866
+2025-06-08 19:34:33,024 - INFO -   Mean Expected WWR: 0.1966
+2025-06-08 19:34:33,024 - INFO -   Mean Absolute Error (MAE): 0.1129
+2025-06-08 19:34:33,024 - INFO -   Mean Squared Error (MSE): 0.0220
+2025-06-08 19:34:33,024 - INFO -   Root Mean Squared Error (RMSE): 0.1484
+2025-06-08 19:34:33,024 - INFO -   Mean Bias (Actual - Expected): -0.1101
+2025-06-08 19:34:33,024 - INFO -   --- Percentage Errors ---
+2025-06-08 19:34:33,024 - INFO -   Mean Absolute Percentage Error (MAPE): 51.5%
+2025-06-08 19:34:33,024 - INFO -   MAE as % of Expected WWR: 57.4%
+2025-06-08 19:34:33,024 - INFO -   RMSE as % of Expected WWR: 75.4%
+2025-06-08 19:34:33,025 - INFO -   Mean Bias as % of Expected WWR: -56.0%
+2025-06-08 19:34:33,025 - INFO - 
+2025-06-08 19:34:33,025 - INFO - Year Interval 1919-1948:
+2025-06-08 19:34:33,025 - INFO -   Samples: 151
+2025-06-08 19:34:33,025 - INFO -   Mean Actual WWR: 0.0675
+2025-06-08 19:34:33,025 - INFO -   Mean Expected WWR: 0.2354
+2025-06-08 19:34:33,025 - INFO -   Mean Absolute Error (MAE): 0.1682
+2025-06-08 19:34:33,025 - INFO -   Mean Squared Error (MSE): 0.0307
+2025-06-08 19:34:33,025 - INFO -   Root Mean Squared Error (RMSE): 0.1752
+2025-06-08 19:34:33,025 - INFO -   Mean Bias (Actual - Expected): -0.1679
+2025-06-08 19:34:33,025 - INFO -   --- Percentage Errors ---
+2025-06-08 19:34:33,025 - INFO -   Mean Absolute Percentage Error (MAPE): 71.4%
+2025-06-08 19:34:33,025 - INFO -   MAE as % of Expected WWR: 71.5%
+2025-06-08 19:34:33,025 - INFO -   RMSE as % of Expected WWR: 74.4%
+2025-06-08 19:34:33,025 - INFO -   Mean Bias as % of Expected WWR: -71.3%
+2025-06-08 19:34:33,025 - INFO - 
+2025-06-08 19:34:33,025 - INFO - Year Interval 1949-1957:
+2025-06-08 19:34:33,025 - INFO -   Samples: 138
+2025-06-08 19:34:33,025 - INFO -   Mean Actual WWR: 0.0668
+2025-06-08 19:34:33,025 - INFO -   Mean Expected WWR: 0.2086
+2025-06-08 19:34:33,025 - INFO -   Mean Absolute Error (MAE): 0.1449
+2025-06-08 19:34:33,025 - INFO -   Mean Squared Error (MSE): 0.0268
+2025-06-08 19:34:33,026 - INFO -   Root Mean Squared Error (RMSE): 0.1636
+2025-06-08 19:34:33,026 - INFO -   Mean Bias (Actual - Expected): -0.1418
+2025-06-08 19:34:33,026 - INFO -   --- Percentage Errors ---
+2025-06-08 19:34:33,026 - INFO -   Mean Absolute Percentage Error (MAPE): 67.4%
+2025-06-08 19:34:33,026 - INFO -   MAE as % of Expected WWR: 69.4%
+2025-06-08 19:34:33,026 - INFO -   RMSE as % of Expected WWR: 78.4%
+2025-06-08 19:34:33,026 - INFO -   Mean Bias as % of Expected WWR: -68.0%
+2025-06-08 19:34:33,026 - INFO - 
+2025-06-08 19:34:33,026 - INFO - Year Interval 1958-1968:
+2025-06-08 19:34:33,026 - INFO -   Samples: 282
+2025-06-08 19:34:33,026 - INFO -   Mean Actual WWR: 0.0699
+2025-06-08 19:34:33,026 - INFO -   Mean Expected WWR: 0.2586
+2025-06-08 19:34:33,026 - INFO -   Mean Absolute Error (MAE): 0.1892
+2025-06-08 19:34:33,026 - INFO -   Mean Squared Error (MSE): 0.0414
+2025-06-08 19:34:33,026 - INFO -   Root Mean Squared Error (RMSE): 0.2034
+2025-06-08 19:34:33,026 - INFO -   Mean Bias (Actual - Expected): -0.1887
+2025-06-08 19:34:33,026 - INFO -   --- Percentage Errors ---
+2025-06-08 19:34:33,026 - INFO -   Mean Absolute Percentage Error (MAPE): 71.9%
+2025-06-08 19:34:33,026 - INFO -   MAE as % of Expected WWR: 73.2%
+2025-06-08 19:34:33,026 - INFO -   RMSE as % of Expected WWR: 78.7%
+2025-06-08 19:34:33,026 - INFO -   Mean Bias as % of Expected WWR: -73.0%
+2025-06-08 19:34:33,026 - INFO - 
+2025-06-08 19:34:33,026 - INFO - Year Interval 1969-1978:
+2025-06-08 19:34:33,027 - INFO -   Samples: 327
+2025-06-08 19:34:33,027 - INFO -   Mean Actual WWR: 0.0699
+2025-06-08 19:34:33,027 - INFO -   Mean Expected WWR: 0.2846
+2025-06-08 19:34:33,027 - INFO -   Mean Absolute Error (MAE): 0.2164
+2025-06-08 19:34:33,027 - INFO -   Mean Squared Error (MSE): 0.0585
+2025-06-08 19:34:33,027 - INFO -   Root Mean Squared Error (RMSE): 0.2418
+2025-06-08 19:34:33,027 - INFO -   Mean Bias (Actual - Expected): -0.2147
+2025-06-08 19:34:33,027 - INFO -   --- Percentage Errors ---
+2025-06-08 19:34:33,027 - INFO -   Mean Absolute Percentage Error (MAPE): 73.7%
+2025-06-08 19:34:33,027 - INFO -   MAE as % of Expected WWR: 76.0%
+2025-06-08 19:34:33,027 - INFO -   RMSE as % of Expected WWR: 85.0%
+2025-06-08 19:34:33,027 - INFO -   Mean Bias as % of Expected WWR: -75.4%
+2025-06-08 19:34:33,027 - INFO - 
+2025-06-08 19:34:33,027 - INFO - Year Interval 1979-1983:
+2025-06-08 19:34:33,027 - INFO -   Samples: 162
+2025-06-08 19:34:33,027 - INFO -   Mean Actual WWR: 0.0663
+2025-06-08 19:34:33,027 - INFO -   Mean Expected WWR: 0.2551
+2025-06-08 19:34:33,027 - INFO -   Mean Absolute Error (MAE): 0.1905
+2025-06-08 19:34:33,027 - INFO -   Mean Squared Error (MSE): 0.0442
+2025-06-08 19:34:33,027 - INFO -   Root Mean Squared Error (RMSE): 0.2103
+2025-06-08 19:34:33,027 - INFO -   Mean Bias (Actual - Expected): -0.1888
+2025-06-08 19:34:33,027 - INFO -   --- Percentage Errors ---
+2025-06-08 19:34:33,027 - INFO -   Mean Absolute Percentage Error (MAPE): 72.3%
+2025-06-08 19:34:33,027 - INFO -   MAE as % of Expected WWR: 74.7%
+2025-06-08 19:34:33,027 - INFO -   RMSE as % of Expected WWR: 82.4%
+2025-06-08 19:34:33,027 - INFO -   Mean Bias as % of Expected WWR: -74.0%
+2025-06-08 19:34:33,027 - INFO - 
+2025-06-08 19:34:33,028 - INFO - Year Interval 1984-1994:
+2025-06-08 19:34:33,028 - INFO -   Samples: 330
+2025-06-08 19:34:33,028 - INFO -   Mean Actual WWR: 0.0711
+2025-06-08 19:34:33,028 - INFO -   Mean Expected WWR: 0.2286
+2025-06-08 19:34:33,028 - INFO -   Mean Absolute Error (MAE): 0.1604
+2025-06-08 19:34:33,028 - INFO -   Mean Squared Error (MSE): 0.0337
+2025-06-08 19:34:33,028 - INFO -   Root Mean Squared Error (RMSE): 0.1836
+2025-06-08 19:34:33,028 - INFO -   Mean Bias (Actual - Expected): -0.1575
+2025-06-08 19:34:33,028 - INFO -   --- Percentage Errors ---
+2025-06-08 19:34:33,028 - INFO -   Mean Absolute Percentage Error (MAPE): 67.4%
+2025-06-08 19:34:33,028 - INFO -   MAE as % of Expected WWR: 70.2%
+2025-06-08 19:34:33,028 - INFO -   RMSE as % of Expected WWR: 80.3%
+2025-06-08 19:34:33,028 - INFO -   Mean Bias as % of Expected WWR: -68.9%
+2025-06-08 19:34:33,028 - INFO - 
+2025-06-08 19:34:33,028 - INFO - Year Interval 1995-2001:
+2025-06-08 19:34:33,028 - INFO -   Samples: 287
+2025-06-08 19:34:33,028 - INFO -   Mean Actual WWR: 0.0654
+2025-06-08 19:34:33,028 - INFO -   Mean Expected WWR: 0.2758
+2025-06-08 19:34:33,028 - INFO -   Mean Absolute Error (MAE): 0.2104
+2025-06-08 19:34:33,028 - INFO -   Mean Squared Error (MSE): 0.0493
+2025-06-08 19:34:33,028 - INFO -   Root Mean Squared Error (RMSE): 0.2221
+2025-06-08 19:34:33,028 - INFO -   Mean Bias (Actual - Expected): -0.2104
+2025-06-08 19:34:33,028 - INFO -   --- Percentage Errors ---
+2025-06-08 19:34:33,028 - INFO -   Mean Absolute Percentage Error (MAPE): 75.5%
+2025-06-08 19:34:33,028 - INFO -   MAE as % of Expected WWR: 76.3%
+2025-06-08 19:34:33,028 - INFO -   RMSE as % of Expected WWR: 80.5%
+2025-06-08 19:34:33,028 - INFO -   Mean Bias as % of Expected WWR: -76.3%
+2025-06-08 19:34:33,028 - INFO - 
+2025-06-08 19:34:33,029 - INFO - Year Interval 2002-2009:
+2025-06-08 19:34:33,029 - INFO -   Samples: 329
+2025-06-08 19:34:33,029 - INFO -   Mean Actual WWR: 0.0662
+2025-06-08 19:34:33,029 - INFO -   Mean Expected WWR: 0.1987
+2025-06-08 19:34:33,029 - INFO -   Mean Absolute Error (MAE): 0.1364
+2025-06-08 19:34:33,029 - INFO -   Mean Squared Error (MSE): 0.0215
+2025-06-08 19:34:33,029 - INFO -   Root Mean Squared Error (RMSE): 0.1465
+2025-06-08 19:34:33,029 - INFO -   Mean Bias (Actual - Expected): -0.1326
+2025-06-08 19:34:33,029 - INFO -   --- Percentage Errors ---
+2025-06-08 19:34:33,029 - INFO -   Mean Absolute Percentage Error (MAPE): 68.2%
+2025-06-08 19:34:33,029 - INFO -   MAE as % of Expected WWR: 68.6%
+2025-06-08 19:34:33,029 - INFO -   RMSE as % of Expected WWR: 73.7%
+2025-06-08 19:34:33,029 - INFO -   Mean Bias as % of Expected WWR: -66.7%
+2025-06-08 19:34:33,029 - INFO - 
+2025-06-08 19:34:33,029 - INFO - Year Interval 2010-2015:
+2025-06-08 19:34:33,029 - INFO -   Samples: 383
+2025-06-08 19:34:33,029 - INFO -   Mean Actual WWR: 0.0740
+2025-06-08 19:34:33,029 - INFO -   Mean Expected WWR: 0.1774
+2025-06-08 19:34:33,029 - INFO -   Mean Absolute Error (MAE): 0.1109
+2025-06-08 19:34:33,029 - INFO -   Mean Squared Error (MSE): 0.0148
+2025-06-08 19:34:33,029 - INFO -   Root Mean Squared Error (RMSE): 0.1217
+2025-06-08 19:34:33,029 - INFO -   Mean Bias (Actual - Expected): -0.1034
+2025-06-08 19:34:33,029 - INFO -   --- Percentage Errors ---
+2025-06-08 19:34:33,029 - INFO -   Mean Absolute Percentage Error (MAPE): 61.2%
+2025-06-08 19:34:33,029 - INFO -   MAE as % of Expected WWR: 62.5%
+2025-06-08 19:34:33,029 - INFO -   RMSE as % of Expected WWR: 68.6%
+2025-06-08 19:34:33,029 - INFO -   Mean Bias as % of Expected WWR: -58.3%
+2025-06-08 19:34:33,029 - INFO - 
+2025-06-08 19:34:33,030 - INFO - Year Interval 2016-2025:
+2025-06-08 19:34:33,030 - INFO -   Samples: 601
+2025-06-08 19:34:33,030 - INFO -   Mean Actual WWR: 0.0759
+2025-06-08 19:34:33,030 - INFO -   Mean Expected WWR: 0.1804
+2025-06-08 19:34:33,030 - INFO -   Mean Absolute Error (MAE): 0.1099
+2025-06-08 19:34:33,030 - INFO -   Mean Squared Error (MSE): 0.0146
+2025-06-08 19:34:33,030 - INFO -   Root Mean Squared Error (RMSE): 0.1207
+2025-06-08 19:34:33,030 - INFO -   Mean Bias (Actual - Expected): -0.1045
+2025-06-08 19:34:33,030 - INFO -   --- Percentage Errors ---
+2025-06-08 19:34:33,030 - INFO -   Mean Absolute Percentage Error (MAPE): 59.8%
+2025-06-08 19:34:33,030 - INFO -   MAE as % of Expected WWR: 60.9%
+2025-06-08 19:34:33,030 - INFO -   RMSE as % of Expected WWR: 66.9%
+2025-06-08 19:34:33,030 - INFO -   Mean Bias as % of Expected WWR: -57.9%
+2025-06-08 19:34:33,030 - INFO - 
+2025-06-08 19:34:33,030 - INFO - === Year Interval Summary ===
+2025-06-08 19:34:33,033 - INFO - Best performing interval (lowest MAE): 2016-2025 (MAE: 0.1099)
+2025-06-08 19:34:33,033 - INFO - Worst performing interval (highest MAE): 1969-1978 (MAE: 0.2164)
+2025-06-08 19:34:33,033 - INFO - Best performing interval (lowest MAPE): 1860-1918 (MAPE: 51.5%)
+2025-06-08 19:34:33,034 - INFO - Worst performing interval (highest MAPE): 1995-2001 (MAPE: 75.5%)
+2025-06-08 19:34:33,034 - INFO - Average MAE across all intervals: 0.1591
+2025-06-08 19:34:33,034 - INFO - Average RMSE across all intervals: 0.1761
+2025-06-08 19:34:33,034 - INFO - Average MAPE across all intervals: 67.3%
+2025-06-08 19:34:33,034 - INFO - Average MAE as % of expected WWR: 69.2%
+2025-06-08 19:34:33,034 - INFO - Average RMSE as % of expected WWR: 76.8%
+2025-06-08 19:34:33,034 - INFO - Standard deviation of MAE across intervals: 0.0375
+2025-06-08 19:34:33,034 - INFO - Standard deviation of MAPE across intervals: 6.8%
+2025-06-08 19:34:33,034 - INFO - Total year intervals processed: 11
+2025-06-08 19:34:33,034 - INFO - 
+=== Building Type within Year Interval Error Analysis ===
+2025-06-08 19:34:33,034 - INFO - 
+Year Interval 1860-1918:
+2025-06-08 19:34:33,034 - INFO -   DHH:
+2025-06-08 19:34:33,034 - INFO -     Samples: 7
+2025-06-08 19:34:33,034 - INFO -     Mean Actual WWR: 0.1077
+2025-06-08 19:34:33,034 - INFO -     Mean Expected WWR: 0.3705
+2025-06-08 19:34:33,034 - INFO -     MAE: 0.2628 (70.9% of expected)
+2025-06-08 19:34:33,034 - INFO -     RMSE: 0.2768 (74.7% of expected)
+2025-06-08 19:34:33,034 - INFO -     MAPE: 70.9%
+2025-06-08 19:34:33,034 - INFO -     Mean Bias: -0.2628 (-70.9%)
+2025-06-08 19:34:33,034 - INFO -   EFH:
+2025-06-08 19:34:33,035 - INFO -     Samples: 20
+2025-06-08 19:34:33,035 - INFO -     Mean Actual WWR: 0.0718
+2025-06-08 19:34:33,035 - INFO -     Mean Expected WWR: 0.1149
+2025-06-08 19:34:33,035 - INFO -     MAE: 0.0483 (42.0% of expected)
+2025-06-08 19:34:33,035 - INFO -     RMSE: 0.0566 (49.2% of expected)
+2025-06-08 19:34:33,035 - INFO -     MAPE: 42.0%
+2025-06-08 19:34:33,035 - INFO -     Mean Bias: -0.0431 (-37.5%)
+2025-06-08 19:34:33,035 - INFO -   RH:
+2025-06-08 19:34:33,035 - INFO -     Samples: 9
+2025-06-08 19:34:33,035 - INFO -     Mean Actual WWR: 0.1028
+2025-06-08 19:34:33,035 - INFO -     Mean Expected WWR: 0.2430
+2025-06-08 19:34:33,035 - INFO -     MAE: 0.1401 (57.7% of expected)
+2025-06-08 19:34:33,035 - INFO -     RMSE: 0.1460 (60.1% of expected)
+2025-06-08 19:34:33,035 - INFO -     MAPE: 57.7%
+2025-06-08 19:34:33,035 - INFO -     Mean Bias: -0.1401 (-57.7%)
+2025-06-08 19:34:33,035 - INFO -   Interval Summary:
+2025-06-08 19:34:33,035 - INFO -     Best building type (lowest MAE): EFH (MAE: 0.0483)
+2025-06-08 19:34:33,035 - INFO -     Worst building type (highest MAE): DHH (MAE: 0.2628)
+2025-06-08 19:34:33,035 - INFO -     Average MAE across building types: 0.1504
+2025-06-08 19:34:33,035 - INFO -     Average MAPE across building types: 56.9%
+2025-06-08 19:34:33,035 - INFO - 
+Year Interval 1919-1948:
+2025-06-08 19:34:33,036 - INFO -   DHH:
+2025-06-08 19:34:33,036 - INFO -     Samples: 44
+2025-06-08 19:34:33,036 - INFO -     Mean Actual WWR: 0.0659
+2025-06-08 19:34:33,036 - INFO -     Mean Expected WWR: 0.2201
+2025-06-08 19:34:33,036 - INFO -     MAE: 0.1542 (70.1% of expected)
+2025-06-08 19:34:33,036 - INFO -     RMSE: 0.1596 (72.5% of expected)
+2025-06-08 19:34:33,036 - INFO -     MAPE: 70.1%
+2025-06-08 19:34:33,036 - INFO -     Mean Bias: -0.1542 (-70.1%)
+2025-06-08 19:34:33,036 - INFO -   EFH:
+2025-06-08 19:34:33,036 - INFO -     Samples: 89
+2025-06-08 19:34:33,036 - INFO -     Mean Actual WWR: 0.0633
+2025-06-08 19:34:33,036 - INFO -     Mean Expected WWR: 0.2227
+2025-06-08 19:34:33,036 - INFO -     MAE: 0.1600 (71.8% of expected)
+2025-06-08 19:34:33,036 - INFO -     RMSE: 0.1648 (74.0% of expected)
+2025-06-08 19:34:33,036 - INFO -     MAPE: 71.8%
+2025-06-08 19:34:33,036 - INFO -     Mean Bias: -0.1594 (-71.6%)
+2025-06-08 19:34:33,037 - INFO -   RH:
+2025-06-08 19:34:33,037 - INFO -     Samples: 18
+2025-06-08 19:34:33,037 - INFO -     Mean Actual WWR: 0.0923
+2025-06-08 19:34:33,037 - INFO -     Mean Expected WWR: 0.3354
+2025-06-08 19:34:33,037 - INFO -     MAE: 0.2431 (72.5% of expected)
+2025-06-08 19:34:33,037 - INFO -     RMSE: 0.2468 (73.6% of expected)
+2025-06-08 19:34:33,037 - INFO -     MAPE: 72.5%
+2025-06-08 19:34:33,037 - INFO -     Mean Bias: -0.2431 (-72.5%)
+2025-06-08 19:34:33,037 - INFO -   Interval Summary:
+2025-06-08 19:34:33,037 - INFO -     Best building type (lowest MAE): DHH (MAE: 0.1542)
+2025-06-08 19:34:33,037 - INFO -     Worst building type (highest MAE): RH (MAE: 0.2431)
+2025-06-08 19:34:33,037 - INFO -     Average MAE across building types: 0.1857
+2025-06-08 19:34:33,037 - INFO -     Average MAPE across building types: 71.5%
+2025-06-08 19:34:33,037 - INFO - 
+Year Interval 1949-1957:
+2025-06-08 19:34:33,037 - INFO -   DHH:
+2025-06-08 19:34:33,037 - INFO -     Samples: 33
+2025-06-08 19:34:33,037 - INFO -     Mean Actual WWR: 0.0672
+2025-06-08 19:34:33,037 - INFO -     Mean Expected WWR: 0.2136
+2025-06-08 19:34:33,037 - INFO -     MAE: 0.1467 (68.7% of expected)
+2025-06-08 19:34:33,037 - INFO -     RMSE: 0.1526 (71.4% of expected)
+2025-06-08 19:34:33,037 - INFO -     MAPE: 68.7%
+2025-06-08 19:34:33,037 - INFO -     Mean Bias: -0.1464 (-68.5%)
+2025-06-08 19:34:33,037 - INFO -   EFH:
+2025-06-08 19:34:33,037 - INFO -     Samples: 77
+2025-06-08 19:34:33,037 - INFO -     Mean Actual WWR: 0.0629
+2025-06-08 19:34:33,037 - INFO -     Mean Expected WWR: 0.1562
+2025-06-08 19:34:33,037 - INFO -     MAE: 0.0987 (63.2% of expected)
+2025-06-08 19:34:33,037 - INFO -     RMSE: 0.1044 (66.8% of expected)
+2025-06-08 19:34:33,037 - INFO -     MAPE: 63.2%
+2025-06-08 19:34:33,037 - INFO -     Mean Bias: -0.0933 (-59.7%)
+2025-06-08 19:34:33,038 - INFO -   RH:
+2025-06-08 19:34:33,038 - INFO -     Samples: 28
+2025-06-08 19:34:33,038 - INFO -     Mean Actual WWR: 0.0770
+2025-06-08 19:34:33,038 - INFO -     Mean Expected WWR: 0.3467
+2025-06-08 19:34:33,038 - INFO -     MAE: 0.2697 (77.8% of expected)
+2025-06-08 19:34:33,038 - INFO -     RMSE: 0.2729 (78.7% of expected)
+2025-06-08 19:34:33,038 - INFO -     MAPE: 77.8%
+2025-06-08 19:34:33,038 - INFO -     Mean Bias: -0.2697 (-77.8%)
+2025-06-08 19:34:33,038 - INFO -   Interval Summary:
+2025-06-08 19:34:33,038 - INFO -     Best building type (lowest MAE): EFH (MAE: 0.0987)
+2025-06-08 19:34:33,038 - INFO -     Worst building type (highest MAE): RH (MAE: 0.2697)
+2025-06-08 19:34:33,038 - INFO -     Average MAE across building types: 0.1717
+2025-06-08 19:34:33,038 - INFO -     Average MAPE across building types: 69.9%
+2025-06-08 19:34:33,038 - INFO - 
+Year Interval 1958-1968:
+2025-06-08 19:34:33,038 - INFO -   DHH:
+2025-06-08 19:34:33,038 - INFO -     Samples: 79
+2025-06-08 19:34:33,038 - INFO -     Mean Actual WWR: 0.0748
+2025-06-08 19:34:33,038 - INFO -     Mean Expected WWR: 0.2489
+2025-06-08 19:34:33,038 - INFO -     MAE: 0.1741 (69.9% of expected)
+2025-06-08 19:34:33,038 - INFO -     RMSE: 0.1789 (71.9% of expected)
+2025-06-08 19:34:33,038 - INFO -     MAPE: 69.9%
+2025-06-08 19:34:33,038 - INFO -     Mean Bias: -0.1741 (-69.9%)
+2025-06-08 19:34:33,039 - INFO -   EFH:
+2025-06-08 19:34:33,039 - INFO -     Samples: 95
+2025-06-08 19:34:33,039 - INFO -     Mean Actual WWR: 0.0627
+2025-06-08 19:34:33,039 - INFO -     Mean Expected WWR: 0.1808
+2025-06-08 19:34:33,039 - INFO -     MAE: 0.1197 (66.2% of expected)
+2025-06-08 19:34:33,039 - INFO -     RMSE: 0.1262 (69.8% of expected)
+2025-06-08 19:34:33,039 - INFO -     MAPE: 66.2%
+2025-06-08 19:34:33,039 - INFO -     Mean Bias: -0.1180 (-65.3%)
+2025-06-08 19:34:33,039 - INFO -   RH:
+2025-06-08 19:34:33,039 - INFO -     Samples: 108
+2025-06-08 19:34:33,039 - INFO -     Mean Actual WWR: 0.0726
+2025-06-08 19:34:33,039 - INFO -     Mean Expected WWR: 0.3342
+2025-06-08 19:34:33,039 - INFO -     MAE: 0.2615 (78.3% of expected)
+2025-06-08 19:34:33,039 - INFO -     RMSE: 0.2657 (79.5% of expected)
+2025-06-08 19:34:33,039 - INFO -     MAPE: 78.3%
+2025-06-08 19:34:33,039 - INFO -     Mean Bias: -0.2615 (-78.3%)
+2025-06-08 19:34:33,039 - INFO -   Interval Summary:
+2025-06-08 19:34:33,039 - INFO -     Best building type (lowest MAE): EFH (MAE: 0.1197)
+2025-06-08 19:34:33,039 - INFO -     Worst building type (highest MAE): RH (MAE: 0.2615)
+2025-06-08 19:34:33,039 - INFO -     Average MAE across building types: 0.1851
+2025-06-08 19:34:33,039 - INFO -     Average MAPE across building types: 71.5%
+2025-06-08 19:34:33,039 - INFO - 
+Year Interval 1969-1978:
+2025-06-08 19:34:33,039 - INFO -   DHH:
+2025-06-08 19:34:33,039 - INFO -     Samples: 112
+2025-06-08 19:34:33,039 - INFO -     Mean Actual WWR: 0.0713
+2025-06-08 19:34:33,039 - INFO -     Mean Expected WWR: 0.2420
+2025-06-08 19:34:33,040 - INFO -     MAE: 0.1715 (70.9% of expected)
+2025-06-08 19:34:33,040 - INFO -     RMSE: 0.1771 (73.2% of expected)
+2025-06-08 19:34:33,040 - INFO -     MAPE: 70.9%
+2025-06-08 19:34:33,040 - INFO -     Mean Bias: -0.1707 (-70.5%)
+2025-06-08 19:34:33,040 - INFO -   EFH:
+2025-06-08 19:34:33,040 - INFO -     Samples: 114
+2025-06-08 19:34:33,040 - INFO -     Mean Actual WWR: 0.0655
+2025-06-08 19:34:33,040 - INFO -     Mean Expected WWR: 0.1926
+2025-06-08 19:34:33,040 - INFO -     MAE: 0.1311 (68.1% of expected)
+2025-06-08 19:34:33,041 - INFO -     RMSE: 0.1364 (70.8% of expected)
+2025-06-08 19:34:33,041 - INFO -     MAPE: 68.1%
+2025-06-08 19:34:33,041 - INFO -     Mean Bias: -0.1270 (-66.0%)
+2025-06-08 19:34:33,041 - INFO -   RH:
+2025-06-08 19:34:33,041 - INFO -     Samples: 101
+2025-06-08 19:34:33,041 - INFO -     Mean Actual WWR: 0.0734
+2025-06-08 19:34:33,041 - INFO -     Mean Expected WWR: 0.4358
+2025-06-08 19:34:33,041 - INFO -     MAE: 0.3623 (83.2% of expected)
+2025-06-08 19:34:33,041 - INFO -     RMSE: 0.3654 (83.9% of expected)
+2025-06-08 19:34:33,041 - INFO -     MAPE: 83.2%
+2025-06-08 19:34:33,041 - INFO -     Mean Bias: -0.3623 (-83.2%)
+2025-06-08 19:34:33,041 - INFO -   Interval Summary:
+2025-06-08 19:34:33,041 - INFO -     Best building type (lowest MAE): EFH (MAE: 0.1311)
+2025-06-08 19:34:33,041 - INFO -     Worst building type (highest MAE): RH (MAE: 0.3623)
+2025-06-08 19:34:33,041 - INFO -     Average MAE across building types: 0.2216
+2025-06-08 19:34:33,041 - INFO -     Average MAPE across building types: 74.0%
+2025-06-08 19:34:33,041 - INFO - 
+Year Interval 1979-1983:
+2025-06-08 19:34:33,041 - INFO -   DHH:
+2025-06-08 19:34:33,041 - INFO -     Samples: 64
+2025-06-08 19:34:33,041 - INFO -     Mean Actual WWR: 0.0658
+2025-06-08 19:34:33,041 - INFO -     Mean Expected WWR: 0.2223
+2025-06-08 19:34:33,041 - INFO -     MAE: 0.1608 (72.3% of expected)
+2025-06-08 19:34:33,041 - INFO -     RMSE: 0.1648 (74.1% of expected)
+2025-06-08 19:34:33,041 - INFO -     MAPE: 72.3%
+2025-06-08 19:34:33,041 - INFO -     Mean Bias: -0.1565 (-70.4%)
+2025-06-08 19:34:33,042 - INFO -   EFH:
+2025-06-08 19:34:33,042 - INFO -     Samples: 47
+2025-06-08 19:34:33,042 - INFO -     Mean Actual WWR: 0.0639
+2025-06-08 19:34:33,042 - INFO -     Mean Expected WWR: 0.1694
+2025-06-08 19:34:33,042 - INFO -     MAE: 0.1055 (62.3% of expected)
+2025-06-08 19:34:33,042 - INFO -     RMSE: 0.1102 (65.1% of expected)
+2025-06-08 19:34:33,042 - INFO -     MAPE: 62.3%
+2025-06-08 19:34:33,042 - INFO -     Mean Bias: -0.1055 (-62.3%)
+2025-06-08 19:34:33,042 - INFO -   RH:
+2025-06-08 19:34:33,042 - INFO -     Samples: 51
+2025-06-08 19:34:33,042 - INFO -     Mean Actual WWR: 0.0691
+2025-06-08 19:34:33,042 - INFO -     Mean Expected WWR: 0.3752
+2025-06-08 19:34:33,042 - INFO -     MAE: 0.3062 (81.6% of expected)
+2025-06-08 19:34:33,042 - INFO -     RMSE: 0.3086 (82.2% of expected)
+2025-06-08 19:34:33,042 - INFO -     MAPE: 81.6%
+2025-06-08 19:34:33,042 - INFO -     Mean Bias: -0.3062 (-81.6%)
+2025-06-08 19:34:33,042 - INFO -   Interval Summary:
+2025-06-08 19:34:33,042 - INFO -     Best building type (lowest MAE): EFH (MAE: 0.1055)
+2025-06-08 19:34:33,042 - INFO -     Worst building type (highest MAE): RH (MAE: 0.3062)
+2025-06-08 19:34:33,042 - INFO -     Average MAE across building types: 0.1908
+2025-06-08 19:34:33,042 - INFO -     Average MAPE across building types: 72.1%
+2025-06-08 19:34:33,042 - INFO - 
+Year Interval 1984-1994:
+2025-06-08 19:34:33,043 - INFO -   DHH:
+2025-06-08 19:34:33,043 - INFO -     Samples: 153
+2025-06-08 19:34:33,043 - INFO -     Mean Actual WWR: 0.0668
+2025-06-08 19:34:33,043 - INFO -     Mean Expected WWR: 0.2078
+2025-06-08 19:34:33,043 - INFO -     MAE: 0.1417 (68.2% of expected)
+2025-06-08 19:34:33,043 - INFO -     RMSE: 0.1472 (70.8% of expected)
+2025-06-08 19:34:33,043 - INFO -     MAPE: 68.2%
+2025-06-08 19:34:33,043 - INFO -     Mean Bias: -0.1410 (-67.8%)
+2025-06-08 19:34:33,043 - INFO -   EFH:
+2025-06-08 19:34:33,043 - INFO -     Samples: 95
+2025-06-08 19:34:33,043 - INFO -     Mean Actual WWR: 0.0694
+2025-06-08 19:34:33,043 - INFO -     Mean Expected WWR: 0.1406
+2025-06-08 19:34:33,043 - INFO -     MAE: 0.0800 (56.9% of expected)
+2025-06-08 19:34:33,043 - INFO -     RMSE: 0.0879 (62.6% of expected)
+2025-06-08 19:34:33,043 - INFO -     MAPE: 56.9%
+2025-06-08 19:34:33,043 - INFO -     Mean Bias: -0.0711 (-50.6%)
+2025-06-08 19:34:33,044 - INFO -   RH:
+2025-06-08 19:34:33,044 - INFO -     Samples: 82
+2025-06-08 19:34:33,044 - INFO -     Mean Actual WWR: 0.0810
+2025-06-08 19:34:33,044 - INFO -     Mean Expected WWR: 0.3694
+2025-06-08 19:34:33,044 - INFO -     MAE: 0.2884 (78.1% of expected)
+2025-06-08 19:34:33,044 - INFO -     RMSE: 0.2936 (79.5% of expected)
+2025-06-08 19:34:33,044 - INFO -     MAPE: 78.1%
+2025-06-08 19:34:33,044 - INFO -     Mean Bias: -0.2884 (-78.1%)
+2025-06-08 19:34:33,044 - INFO -   Interval Summary:
+2025-06-08 19:34:33,044 - INFO -     Best building type (lowest MAE): EFH (MAE: 0.0800)
+2025-06-08 19:34:33,044 - INFO -     Worst building type (highest MAE): RH (MAE: 0.2884)
+2025-06-08 19:34:33,044 - INFO -     Average MAE across building types: 0.1700
+2025-06-08 19:34:33,044 - INFO -     Average MAPE across building types: 67.7%
+2025-06-08 19:34:33,044 - INFO - 
+Year Interval 1995-2001:
+2025-06-08 19:34:33,044 - INFO -   DHH:
+2025-06-08 19:34:33,044 - INFO -     Samples: 141
+2025-06-08 19:34:33,044 - INFO -     Mean Actual WWR: 0.0664
+2025-06-08 19:34:33,044 - INFO -     Mean Expected WWR: 0.2340
+2025-06-08 19:34:33,044 - INFO -     MAE: 0.1676 (71.6% of expected)
+2025-06-08 19:34:33,044 - INFO -     RMSE: 0.1732 (74.0% of expected)
+2025-06-08 19:34:33,044 - INFO -     MAPE: 71.6%
+2025-06-08 19:34:33,044 - INFO -     Mean Bias: -0.1676 (-71.6%)
+2025-06-08 19:34:33,044 - INFO -   EFH:
+2025-06-08 19:34:33,044 - INFO -     Samples: 75
+2025-06-08 19:34:33,044 - INFO -     Mean Actual WWR: 0.0597
+2025-06-08 19:34:33,044 - INFO -     Mean Expected WWR: 0.2567
+2025-06-08 19:34:33,044 - INFO -     MAE: 0.1971 (76.8% of expected)
+2025-06-08 19:34:33,044 - INFO -     RMSE: 0.2003 (78.0% of expected)
+2025-06-08 19:34:33,044 - INFO -     MAPE: 76.8%
+2025-06-08 19:34:33,044 - INFO -     Mean Bias: -0.1971 (-76.8%)
+2025-06-08 19:34:33,045 - INFO -   RH:
+2025-06-08 19:34:33,045 - INFO -     Samples: 71
+2025-06-08 19:34:33,045 - INFO -     Mean Actual WWR: 0.0694
+2025-06-08 19:34:33,045 - INFO -     Mean Expected WWR: 0.3790
+2025-06-08 19:34:33,045 - INFO -     MAE: 0.3097 (81.7% of expected)
+2025-06-08 19:34:33,045 - INFO -     RMSE: 0.3121 (82.3% of expected)
+2025-06-08 19:34:33,045 - INFO -     MAPE: 81.7%
+2025-06-08 19:34:33,045 - INFO -     Mean Bias: -0.3097 (-81.7%)
+2025-06-08 19:34:33,045 - INFO -   Interval Summary:
+2025-06-08 19:34:33,045 - INFO -     Best building type (lowest MAE): DHH (MAE: 0.1676)
+2025-06-08 19:34:33,045 - INFO -     Worst building type (highest MAE): RH (MAE: 0.3097)
+2025-06-08 19:34:33,045 - INFO -     Average MAE across building types: 0.2248
+2025-06-08 19:34:33,045 - INFO -     Average MAPE across building types: 76.7%
+2025-06-08 19:34:33,045 - INFO - 
+Year Interval 2002-2009:
+2025-06-08 19:34:33,045 - INFO -   DHH:
+2025-06-08 19:34:33,045 - INFO -     Samples: 148
+2025-06-08 19:34:33,045 - INFO -     Mean Actual WWR: 0.0607
+2025-06-08 19:34:33,045 - INFO -     Mean Expected WWR: 0.1818
+2025-06-08 19:34:33,045 - INFO -     MAE: 0.1211 (66.6% of expected)
+2025-06-08 19:34:33,045 - INFO -     RMSE: 0.1263 (69.5% of expected)
+2025-06-08 19:34:33,045 - INFO -     MAPE: 66.6%
+2025-06-08 19:34:33,045 - INFO -     Mean Bias: -0.1211 (-66.6%)
+2025-06-08 19:34:33,046 - INFO -   EFH:
+2025-06-08 19:34:33,046 - INFO -     Samples: 76
+2025-06-08 19:34:33,046 - INFO -     Mean Actual WWR: 0.0658
+2025-06-08 19:34:33,046 - INFO -     Mean Expected WWR: 0.1498
+2025-06-08 19:34:33,046 - INFO -     MAE: 0.1005 (67.1% of expected)
+2025-06-08 19:34:33,046 - INFO -     RMSE: 0.1092 (72.9% of expected)
+2025-06-08 19:34:33,046 - INFO -     MAPE: 67.1%
+2025-06-08 19:34:33,046 - INFO -     Mean Bias: -0.0841 (-56.1%)
+2025-06-08 19:34:33,046 - INFO -   RH:
+2025-06-08 19:34:33,046 - INFO -     Samples: 105
+2025-06-08 19:34:33,046 - INFO -     Mean Actual WWR: 0.0741
+2025-06-08 19:34:33,046 - INFO -     Mean Expected WWR: 0.2580
+2025-06-08 19:34:33,046 - INFO -     MAE: 0.1839 (71.3% of expected)
+2025-06-08 19:34:33,046 - INFO -     RMSE: 0.1901 (73.7% of expected)
+2025-06-08 19:34:33,046 - INFO -     MAPE: 71.3%
+2025-06-08 19:34:33,046 - INFO -     Mean Bias: -0.1839 (-71.3%)
+2025-06-08 19:34:33,046 - INFO -   Interval Summary:
+2025-06-08 19:34:33,046 - INFO -     Best building type (lowest MAE): EFH (MAE: 0.1005)
+2025-06-08 19:34:33,046 - INFO -     Worst building type (highest MAE): RH (MAE: 0.1839)
+2025-06-08 19:34:33,046 - INFO -     Average MAE across building types: 0.1352
+2025-06-08 19:34:33,046 - INFO -     Average MAPE across building types: 68.3%
+2025-06-08 19:34:33,046 - INFO - 
+Year Interval 2010-2015:
+2025-06-08 19:34:33,046 - INFO -   DHH:
+2025-06-08 19:34:33,046 - INFO -     Samples: 174
+2025-06-08 19:34:33,046 - INFO -     Mean Actual WWR: 0.0662
+2025-06-08 19:34:33,047 - INFO -     Mean Expected WWR: 0.2042
+2025-06-08 19:34:33,047 - INFO -     MAE: 0.1392 (68.2% of expected)
+2025-06-08 19:34:33,047 - INFO -     RMSE: 0.1437 (70.4% of expected)
+2025-06-08 19:34:33,047 - INFO -     MAPE: 68.2%
+2025-06-08 19:34:33,047 - INFO -     Mean Bias: -0.1380 (-67.6%)
+2025-06-08 19:34:33,047 - INFO -   EFH:
+2025-06-08 19:34:33,047 - INFO -     Samples: 83
+2025-06-08 19:34:33,047 - INFO -     Mean Actual WWR: 0.0740
+2025-06-08 19:34:33,047 - INFO -     Mean Expected WWR: 0.1845
+2025-06-08 19:34:33,047 - INFO -     MAE: 0.1152 (62.4% of expected)
+2025-06-08 19:34:33,047 - INFO -     RMSE: 0.1224 (66.3% of expected)
+2025-06-08 19:34:33,047 - INFO -     MAPE: 62.4%
+2025-06-08 19:34:33,047 - INFO -     Mean Bias: -0.1106 (-59.9%)
+2025-06-08 19:34:33,047 - INFO -   RH:
+2025-06-08 19:34:33,047 - INFO -     Samples: 126
+2025-06-08 19:34:33,047 - INFO -     Mean Actual WWR: 0.0848
+2025-06-08 19:34:33,047 - INFO -     Mean Expected WWR: 0.1357
+2025-06-08 19:34:33,047 - INFO -     MAE: 0.0691 (50.9% of expected)
+2025-06-08 19:34:33,047 - INFO -     RMSE: 0.0812 (59.8% of expected)
+2025-06-08 19:34:33,047 - INFO -     MAPE: 50.9%
+2025-06-08 19:34:33,047 - INFO -     Mean Bias: -0.0509 (-37.5%)
+2025-06-08 19:34:33,047 - INFO -   Interval Summary:
+2025-06-08 19:34:33,047 - INFO -     Best building type (lowest MAE): RH (MAE: 0.0691)
+2025-06-08 19:34:33,047 - INFO -     Worst building type (highest MAE): DHH (MAE: 0.1392)
+2025-06-08 19:34:33,047 - INFO -     Average MAE across building types: 0.1078
+2025-06-08 19:34:33,047 - INFO -     Average MAPE across building types: 60.5%
+2025-06-08 19:34:33,047 - INFO - 
+Year Interval 2016-2025:
+2025-06-08 19:34:33,048 - INFO -   DHH:
+2025-06-08 19:34:33,048 - INFO -     Samples: 313
+2025-06-08 19:34:33,048 - INFO -     Mean Actual WWR: 0.0734
+2025-06-08 19:34:33,049 - INFO -     Mean Expected WWR: 0.2042
+2025-06-08 19:34:33,049 - INFO -     MAE: 0.1317 (64.5% of expected)
+2025-06-08 19:34:33,049 - INFO -     RMSE: 0.1383 (67.8% of expected)
+2025-06-08 19:34:33,049 - INFO -     MAPE: 64.5%
+2025-06-08 19:34:33,049 - INFO -     Mean Bias: -0.1308 (-64.0%)
+2025-06-08 19:34:33,049 - INFO -   EFH:
+2025-06-08 19:34:33,049 - INFO -     Samples: 111
+2025-06-08 19:34:33,049 - INFO -     Mean Actual WWR: 0.0695
+2025-06-08 19:34:33,049 - INFO -     Mean Expected WWR: 0.1845
+2025-06-08 19:34:33,049 - INFO -     MAE: 0.1180 (64.0% of expected)
+2025-06-08 19:34:33,049 - INFO -     RMSE: 0.1241 (67.2% of expected)
+2025-06-08 19:34:33,049 - INFO -     MAPE: 64.0%
+2025-06-08 19:34:33,049 - INFO -     Mean Bias: -0.1151 (-62.4%)
+2025-06-08 19:34:33,049 - INFO -   RH:
+2025-06-08 19:34:33,049 - INFO -     Samples: 177
+2025-06-08 19:34:33,049 - INFO -     Mean Actual WWR: 0.0843
+2025-06-08 19:34:33,049 - INFO -     Mean Expected WWR: 0.1357
+2025-06-08 19:34:33,049 - INFO -     MAE: 0.0663 (48.8% of expected)
+2025-06-08 19:34:33,050 - INFO -     RMSE: 0.0773 (56.9% of expected)
+2025-06-08 19:34:33,050 - INFO -     MAPE: 48.8%
+2025-06-08 19:34:33,050 - INFO -     Mean Bias: -0.0514 (-37.9%)
+2025-06-08 19:34:33,050 - INFO -   Interval Summary:
+2025-06-08 19:34:33,050 - INFO -     Best building type (lowest MAE): RH (MAE: 0.0663)
+2025-06-08 19:34:33,050 - INFO -     Worst building type (highest MAE): DHH (MAE: 0.1317)
+2025-06-08 19:34:33,050 - INFO -     Average MAE across building types: 0.1053
+2025-06-08 19:34:33,050 - INFO -     Average MAPE across building types: 59.1%
+2025-06-08 19:34:33,050 - INFO - 
+=== Overall Building Type Performance Summary ===
+2025-06-08 19:34:33,054 - INFO - DHH:
+2025-06-08 19:34:33,054 - INFO -   Average MAE across 11 intervals: 0.1610 (±0.0360)
+2025-06-08 19:34:33,054 - INFO -   Average MAPE across 11 intervals: 69.3% (±2.2%)
+2025-06-08 19:34:33,054 - INFO -   Best interval MAE: 0.1211
+2025-06-08 19:34:33,054 - INFO -   Worst interval MAE: 0.2628
+2025-06-08 19:34:33,054 - INFO - EFH:
+2025-06-08 19:34:33,054 - INFO -   Average MAE across 11 intervals: 0.1158 (±0.0373)
+2025-06-08 19:34:33,054 - INFO -   Average MAPE across 11 intervals: 63.7% (±8.5%)
+2025-06-08 19:34:33,054 - INFO -   Best interval MAE: 0.0483
+2025-06-08 19:34:33,054 - INFO -   Worst interval MAE: 0.1971
+2025-06-08 19:34:33,054 - INFO - RH:
+2025-06-08 19:34:33,054 - INFO -   Average MAE across 11 intervals: 0.2273 (±0.0947)
+2025-06-08 19:34:33,054 - INFO -   Average MAPE across 11 intervals: 71.1% (±12.1%)
+2025-06-08 19:34:33,054 - INFO -   Best interval MAE: 0.0663
+2025-06-08 19:34:33,054 - INFO -   Worst interval MAE: 0.3623

@@ -1,0 +1,217 @@
+2025-06-08 15:14:32,881 - INFO - Label Encoding Mapping:
+2025-06-08 15:14:32,881 - INFO - office -> 0
+2025-06-08 15:14:32,881 - INFO - residential -> 1
+2025-06-08 15:14:32,881 - INFO - Class names in order: ['office', 'residential']
+2025-06-08 15:14:32,882 - INFO - Class Distribution:
+2025-06-08 15:14:32,882 - INFO - Office: 265
+2025-06-08 15:14:32,882 - INFO - Residential: 3026
+2025-06-08 15:14:32,882 - INFO - 
+Sample mappings:
+2025-06-08 15:14:32,885 - INFO - Buero/Praxis-GB -> office -> 0
+2025-06-08 15:14:32,885 - INFO - DHH -> residential -> 1
+2025-06-08 15:14:32,885 - INFO - EFH -> residential -> 1
+2025-06-08 15:14:32,885 - INFO - RH -> residential -> 1
+2025-06-08 15:14:32,889 - INFO - Training samples: 2632
+2025-06-08 15:14:32,889 - INFO - Validation samples: 329
+2025-06-08 15:14:32,889 - INFO - Test samples: 330
+2025-06-08 15:14:32,889 - INFO - Class distribution in splits:
+2025-06-08 15:14:32,889 - INFO - Train: Office=212 (8.1%), Residential=2420 (91.9%)
+2025-06-08 15:14:32,889 - INFO - Validation: Office=26 (7.9%), Residential=303 (92.1%)
+2025-06-08 15:14:32,889 - INFO - Test: Office=27 (8.2%), Residential=303 (91.8%)
+2025-06-08 15:14:32,890 - INFO - Training class counts: Office=212, Residential=2420
+2025-06-08 15:14:32,894 - INFO - Using WeightedRandomSampler with class weights: Office=0.0047, Residential=0.0004
+2025-06-08 15:14:32,909 - INFO - Using device: mps
+2025-06-08 15:14:37,453 - INFO - Model Architecture:
+2025-06-08 15:14:37,453 - INFO - DINOv2_Classifier(
+  (dinov2): Dinov2Model(
+    (embeddings): Dinov2Embeddings(
+      (patch_embeddings): Dinov2PatchEmbeddings(
+        (projection): Conv2d(3, 768, kernel_size=(14, 14), stride=(14, 14))
+      )
+      (dropout): Dropout(p=0.0, inplace=False)
+    )
+    (encoder): Dinov2Encoder(
+      (layer): ModuleList(
+        (0-11): 12 x Dinov2Layer(
+          (norm1): LayerNorm((768,), eps=1e-06, elementwise_affine=True)
+          (attention): Dinov2SdpaAttention(
+            (attention): Dinov2SdpaSelfAttention(
+              (query): Linear(in_features=768, out_features=768, bias=True)
+              (key): Linear(in_features=768, out_features=768, bias=True)
+              (value): Linear(in_features=768, out_features=768, bias=True)
+              (dropout): Dropout(p=0.0, inplace=False)
+            )
+            (output): Dinov2SelfOutput(
+              (dense): Linear(in_features=768, out_features=768, bias=True)
+              (dropout): Dropout(p=0.0, inplace=False)
+            )
+          )
+          (layer_scale1): Dinov2LayerScale()
+          (drop_path): Identity()
+          (norm2): LayerNorm((768,), eps=1e-06, elementwise_affine=True)
+          (mlp): Dinov2MLP(
+            (fc1): Linear(in_features=768, out_features=3072, bias=True)
+            (activation): GELUActivation()
+            (fc2): Linear(in_features=3072, out_features=768, bias=True)
+          )
+          (layer_scale2): Dinov2LayerScale()
+        )
+      )
+    )
+    (layernorm): LayerNorm((768,), eps=1e-06, elementwise_affine=True)
+  )
+  (regressor): Sequential(
+    (0): Linear(in_features=768, out_features=1024, bias=True)
+    (1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+    (2): SiLU()
+    (3): Dropout(p=0.5, inplace=False)
+    (4): ResidualBlock(
+      (layer): Sequential(
+        (0): Linear(in_features=1024, out_features=1024, bias=True)
+        (1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+        (2): SiLU()
+        (3): Dropout(p=0.3, inplace=False)
+      )
+    )
+    (5): Linear(in_features=1024, out_features=512, bias=True)
+    (6): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+    (7): SiLU()
+    (8): Dropout(p=0.5, inplace=False)
+    (9): ResidualBlock(
+      (layer): Sequential(
+        (0): Linear(in_features=512, out_features=512, bias=True)
+        (1): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+        (2): SiLU()
+        (3): Dropout(p=0.3, inplace=False)
+      )
+    )
+    (10): Linear(in_features=512, out_features=256, bias=True)
+    (11): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+    (12): SiLU()
+    (13): Dropout(p=0.5, inplace=False)
+    (14): Linear(in_features=256, out_features=128, bias=True)
+    (15): SiLU()
+    (16): Dropout(p=0.5, inplace=False)
+    (17): Linear(in_features=128, out_features=2, bias=True)
+  )
+)
+2025-06-08 15:14:37,456 - INFO - Class weights for loss function: Office=6.2075, Residential=0.5438
+2025-06-08 15:14:37,456 - INFO - Loss Function: CrossEntropyLoss()
+2025-06-08 15:14:37,456 - INFO - Optimizer: AdamW (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.0001
+    maximize: False
+    weight_decay: 0.001
+)
+2025-06-08 15:14:37,456 - INFO -  - Learning Rate: 0.0001
+2025-06-08 15:14:37,456 - INFO -  - Weight Decay: 0.001
+2025-06-08 15:14:37,456 - INFO - Scheduler: CosineAnnealingLR
+2025-06-08 15:14:37,456 - INFO -  - T_max: 100
+2025-06-08 15:14:37,456 - INFO -  - Eta_min: 1e-06
+2025-06-08 15:15:35,310 - INFO - Training batch composition - Office: 1292, Residential: 1340
+2025-06-08 15:15:35,312 - INFO - Training batch percentages - Office: 49.1%, Residential: 50.9%
+2025-06-08 15:15:42,287 - INFO - Epoch [1/100], Training Loss: 0.3582, Training Accuracy: 50.04%, Validation Loss: 1.0974, Validation Accuracy: 7.90%, LR: 0.000100
+2025-06-08 15:15:42,287 - INFO - Val Metrics - office: P=0.079, R=1.000, F1=0.146 | residential: P=0.000, R=0.000, F1=0.000
+2025-06-08 15:16:46,864 - INFO - Epoch [2/100], Training Loss: 0.1443, Training Accuracy: 78.69%, Validation Loss: 0.3774, Validation Accuracy: 90.88%, LR: 0.000100
+2025-06-08 15:16:46,865 - INFO - Val Metrics - office: P=0.460, R=0.885, F1=0.605 | residential: P=0.989, R=0.911, F1=0.948
+2025-06-08 15:17:53,170 - INFO - Epoch [3/100], Training Loss: 0.0973, Training Accuracy: 91.11%, Validation Loss: 0.4561, Validation Accuracy: 91.19%, LR: 0.000100
+2025-06-08 15:17:53,171 - INFO - Val Metrics - office: P=0.469, R=0.885, F1=0.613 | residential: P=0.989, R=0.914, F1=0.950
+2025-06-08 15:18:58,671 - INFO - Epoch [4/100], Training Loss: 0.0770, Training Accuracy: 93.12%, Validation Loss: 0.3960, Validation Accuracy: 92.71%, LR: 0.000100
+2025-06-08 15:18:58,672 - INFO - Val Metrics - office: P=0.524, R=0.846, F1=0.647 | residential: P=0.986, R=0.934, F1=0.959
+2025-06-08 15:20:03,174 - INFO - Epoch [5/100], Training Loss: 0.0696, Training Accuracy: 92.97%, Validation Loss: 0.5125, Validation Accuracy: 89.06%, LR: 0.000100
+2025-06-08 15:20:03,175 - INFO - Val Metrics - office: P=0.414, R=0.923, F1=0.571 | residential: P=0.993, R=0.888, F1=0.937
+2025-06-08 15:21:07,929 - INFO - Epoch [6/100], Training Loss: 0.0486, Training Accuracy: 95.97%, Validation Loss: 0.3467, Validation Accuracy: 94.53%, LR: 0.000099
+2025-06-08 15:21:07,929 - INFO - Val Metrics - office: P=0.618, R=0.808, F1=0.700 | residential: P=0.983, R=0.957, F1=0.970
+2025-06-08 15:22:12,971 - INFO - Epoch [7/100], Training Loss: 0.0413, Training Accuracy: 96.16%, Validation Loss: 0.4311, Validation Accuracy: 95.44%, LR: 0.000099
+2025-06-08 15:22:12,973 - INFO - Val Metrics - office: P=0.690, R=0.769, F1=0.727 | residential: P=0.980, R=0.970, F1=0.975
+2025-06-08 15:23:17,206 - INFO - Epoch [8/100], Training Loss: 0.0365, Training Accuracy: 96.39%, Validation Loss: 0.4729, Validation Accuracy: 94.22%, LR: 0.000099
+2025-06-08 15:23:17,207 - INFO - Val Metrics - office: P=0.606, R=0.769, F1=0.678 | residential: P=0.980, R=0.957, F1=0.968
+2025-06-08 15:24:20,864 - INFO - Epoch [9/100], Training Loss: 0.0425, Training Accuracy: 95.33%, Validation Loss: 0.4220, Validation Accuracy: 93.92%, LR: 0.000098
+2025-06-08 15:24:20,866 - INFO - Val Metrics - office: P=0.583, R=0.808, F1=0.677 | residential: P=0.983, R=0.950, F1=0.966
+2025-06-08 15:25:25,785 - INFO - Epoch [10/100], Training Loss: 0.0343, Training Accuracy: 97.04%, Validation Loss: 0.4295, Validation Accuracy: 95.14%, LR: 0.000098
+2025-06-08 15:25:25,786 - INFO - Val Metrics - office: P=0.656, R=0.808, F1=0.724 | residential: P=0.983, R=0.964, F1=0.973
+2025-06-08 15:25:26,257 - INFO - Confusion matrix saved to: val_confusion_matrix_epoch_10.png
+2025-06-08 15:25:26,257 - INFO - 
+Validation Confusion Matrix - Epoch 10:
+2025-06-08 15:25:26,257 - INFO - Confusion Matrix (rows=actual, cols=predicted):
+2025-06-08 15:25:26,257 - INFO -                    office  residential
+2025-06-08 15:25:26,257 - INFO -       office           21            5
+2025-06-08 15:25:26,257 - INFO -  residential           11          292
+2025-06-08 15:26:30,278 - INFO - Epoch [11/100], Training Loss: 0.0266, Training Accuracy: 97.34%, Validation Loss: 0.4493, Validation Accuracy: 95.44%, LR: 0.000098
+2025-06-08 15:26:30,278 - INFO - Val Metrics - office: P=0.677, R=0.808, F1=0.737 | residential: P=0.983, R=0.967, F1=0.975
+2025-06-08 15:27:33,538 - INFO - Epoch [12/100], Training Loss: 0.0352, Training Accuracy: 96.85%, Validation Loss: 0.4202, Validation Accuracy: 95.74%, LR: 0.000097
+2025-06-08 15:27:33,540 - INFO - Val Metrics - office: P=0.700, R=0.808, F1=0.750 | residential: P=0.983, R=0.970, F1=0.977
+2025-06-08 15:28:37,368 - INFO - Epoch [13/100], Training Loss: 0.0303, Training Accuracy: 96.50%, Validation Loss: 0.4479, Validation Accuracy: 96.35%, LR: 0.000097
+2025-06-08 15:28:37,369 - INFO - Val Metrics - office: P=0.750, R=0.808, F1=0.778 | residential: P=0.983, R=0.977, F1=0.980
+2025-06-08 15:29:41,363 - INFO - Epoch [14/100], Training Loss: 0.0243, Training Accuracy: 97.53%, Validation Loss: 0.5169, Validation Accuracy: 95.14%, LR: 0.000096
+2025-06-08 15:29:41,364 - INFO - Val Metrics - office: P=0.656, R=0.808, F1=0.724 | residential: P=0.983, R=0.964, F1=0.973
+2025-06-08 15:30:44,923 - INFO - Epoch [15/100], Training Loss: 0.0243, Training Accuracy: 97.57%, Validation Loss: 0.5036, Validation Accuracy: 95.14%, LR: 0.000095
+2025-06-08 15:30:44,925 - INFO - Val Metrics - office: P=0.667, R=0.769, F1=0.714 | residential: P=0.980, R=0.967, F1=0.973
+2025-06-08 15:31:49,217 - INFO - Epoch [16/100], Training Loss: 0.0214, Training Accuracy: 98.10%, Validation Loss: 0.5025, Validation Accuracy: 95.44%, LR: 0.000095
+2025-06-08 15:31:49,218 - INFO - Val Metrics - office: P=0.690, R=0.769, F1=0.727 | residential: P=0.980, R=0.970, F1=0.975
+2025-06-08 15:32:53,038 - INFO - Epoch [17/100], Training Loss: 0.0278, Training Accuracy: 97.07%, Validation Loss: 0.4387, Validation Accuracy: 95.74%, LR: 0.000094
+2025-06-08 15:32:53,040 - INFO - Val Metrics - office: P=0.700, R=0.808, F1=0.750 | residential: P=0.983, R=0.970, F1=0.977
+2025-06-08 15:33:56,494 - INFO - Epoch [18/100], Training Loss: 0.0231, Training Accuracy: 97.83%, Validation Loss: 0.4606, Validation Accuracy: 96.66%, LR: 0.000093
+2025-06-08 15:33:56,496 - INFO - Val Metrics - office: P=0.778, R=0.808, F1=0.792 | residential: P=0.983, R=0.980, F1=0.982
+2025-06-08 15:35:00,763 - INFO - Epoch [19/100], Training Loss: 0.0244, Training Accuracy: 97.45%, Validation Loss: 0.4562, Validation Accuracy: 95.44%, LR: 0.000092
+2025-06-08 15:35:00,764 - INFO - Val Metrics - office: P=0.690, R=0.769, F1=0.727 | residential: P=0.980, R=0.970, F1=0.975
+2025-06-08 15:36:05,313 - INFO - Epoch [20/100], Training Loss: 0.0249, Training Accuracy: 97.38%, Validation Loss: 0.4914, Validation Accuracy: 96.66%, LR: 0.000091
+2025-06-08 15:36:05,315 - INFO - Val Metrics - office: P=0.800, R=0.769, F1=0.784 | residential: P=0.980, R=0.983, F1=0.982
+2025-06-08 15:36:05,491 - INFO - Confusion matrix saved to: val_confusion_matrix_epoch_20.png
+2025-06-08 15:36:05,492 - INFO - 
+Validation Confusion Matrix - Epoch 20:
+2025-06-08 15:36:05,492 - INFO - Confusion Matrix (rows=actual, cols=predicted):
+2025-06-08 15:36:05,492 - INFO -                    office  residential
+2025-06-08 15:36:05,492 - INFO -       office           20            6
+2025-06-08 15:36:05,492 - INFO -  residential            5          298
+2025-06-08 15:37:09,719 - INFO - Epoch [21/100], Training Loss: 0.0233, Training Accuracy: 97.64%, Validation Loss: 0.4488, Validation Accuracy: 96.35%, LR: 0.000091
+2025-06-08 15:37:09,720 - INFO - Val Metrics - office: P=0.769, R=0.769, F1=0.769 | residential: P=0.980, R=0.980, F1=0.980
+2025-06-08 15:38:13,654 - INFO - Epoch [22/100], Training Loss: 0.0228, Training Accuracy: 97.87%, Validation Loss: 0.5278, Validation Accuracy: 96.05%, LR: 0.000090
+2025-06-08 15:38:13,655 - INFO - Val Metrics - office: P=0.741, R=0.769, F1=0.755 | residential: P=0.980, R=0.977, F1=0.979
+2025-06-08 15:39:18,295 - INFO - Epoch [23/100], Training Loss: 0.0184, Training Accuracy: 98.06%, Validation Loss: 0.5785, Validation Accuracy: 96.35%, LR: 0.000089
+2025-06-08 15:39:18,296 - INFO - Val Metrics - office: P=0.818, R=0.692, F1=0.750 | residential: P=0.974, R=0.987, F1=0.980
+2025-06-08 15:40:23,604 - INFO - Epoch [24/100], Training Loss: 0.0163, Training Accuracy: 98.37%, Validation Loss: 0.5639, Validation Accuracy: 96.66%, LR: 0.000088
+2025-06-08 15:40:23,605 - INFO - Val Metrics - office: P=0.826, R=0.731, F1=0.776 | residential: P=0.977, R=0.987, F1=0.982
+2025-06-08 15:41:28,220 - INFO - Epoch [25/100], Training Loss: 0.0171, Training Accuracy: 98.37%, Validation Loss: 0.6242, Validation Accuracy: 95.74%, LR: 0.000087
+2025-06-08 15:41:28,221 - INFO - Val Metrics - office: P=0.773, R=0.654, F1=0.708 | residential: P=0.971, R=0.983, F1=0.977
+2025-06-08 15:42:32,975 - INFO - Epoch [26/100], Training Loss: 0.0176, Training Accuracy: 98.37%, Validation Loss: 0.5763, Validation Accuracy: 95.74%, LR: 0.000086
+2025-06-08 15:42:32,976 - INFO - Val Metrics - office: P=0.714, R=0.769, F1=0.741 | residential: P=0.980, R=0.974, F1=0.977
+2025-06-08 15:42:33,154 - INFO - Confusion matrix saved to: val_confusion_matrix_epoch_26.png
+2025-06-08 15:42:33,154 - INFO - 
+Validation Confusion Matrix - Epoch 26:
+2025-06-08 15:42:33,154 - INFO - Confusion Matrix (rows=actual, cols=predicted):
+2025-06-08 15:42:33,154 - INFO -                    office  residential
+2025-06-08 15:42:33,154 - INFO -       office           20            6
+2025-06-08 15:42:33,154 - INFO -  residential            8          295
+2025-06-08 15:42:33,154 - INFO - Early stopping triggered.
+2025-06-08 15:42:40,739 - INFO - Final Test Loss: 0.2761
+2025-06-08 15:42:40,739 - INFO - Final Test Accuracy: 92.73%
+2025-06-08 15:42:40,904 - INFO - Confusion matrix saved to: test_confusion_matrix.png
+2025-06-08 15:42:40,904 - INFO - 
+Test Set Confusion Matrix:
+2025-06-08 15:42:40,904 - INFO - Confusion Matrix (rows=actual, cols=predicted):
+2025-06-08 15:42:40,904 - INFO -                    office  residential
+2025-06-08 15:42:40,904 - INFO -       office           25            2
+2025-06-08 15:42:40,904 - INFO -  residential           22          281
+2025-06-08 15:42:40,907 - INFO - Detailed Classification Report:
+2025-06-08 15:42:40,907 - INFO -               precision    recall  f1-score   support
+
+      office     0.5319    0.9259    0.6757        27
+ residential     0.9929    0.9274    0.9590       303
+
+    accuracy                         0.9273       330
+   macro avg     0.7624    0.9267    0.8174       330
+weighted avg     0.9552    0.9273    0.9359       330
+
+2025-06-08 15:42:40,908 - INFO - Per-class metrics:
+2025-06-08 15:42:40,908 - INFO - office: Precision=0.5319, Recall=0.9259, F1=0.6757, Support=27
+2025-06-08 15:42:40,908 - INFO - residential: Precision=0.9929, Recall=0.9274, F1=0.9590, Support=303
+2025-06-08 15:42:40,910 - INFO - Macro averages: Precision=0.7624, Recall=0.9267, F1=0.8174
+2025-06-08 15:42:40,910 - INFO - Weighted averages: Precision=0.9552, Recall=0.9273, F1=0.9359

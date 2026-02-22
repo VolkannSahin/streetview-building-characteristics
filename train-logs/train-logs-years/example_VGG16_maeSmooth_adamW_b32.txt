@@ -1,0 +1,111 @@
+2025-03-12 18:02:02,460 - INFO - Training samples: 2632
+2025-03-12 18:02:02,460 - INFO - Validation samples: 329
+2025-03-12 18:02:02,460 - INFO - Test samples: 330
+2025-03-12 18:02:02,480 - INFO - Using device: mps
+2025-03-12 18:02:03,474 - INFO - Loss Function: SmoothL1Loss()
+2025-03-12 18:02:03,474 - INFO - Optimizer: AdamW (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.0005
+    maximize: False
+    weight_decay: 0.0001
+)
+2025-03-12 18:02:03,474 - INFO -  - Learning Rate: 0.0005
+2025-03-12 18:02:03,474 - INFO -  - Weight Decay: 0.0001
+2025-03-12 18:02:03,476 - INFO - Scheduler: ReduceLROnPlateau
+2025-03-12 18:02:03,476 - INFO -  - Mode: min
+2025-03-12 18:02:03,476 - INFO -  - Factor: 0.5
+2025-03-12 18:02:03,476 - INFO -  - Patience: 3
+2025-03-12 18:02:03,476 - INFO -  - Min LR: [1e-06]
+2025-03-12 18:04:35,916 - INFO - Training samples: 2632
+2025-03-12 18:04:35,916 - INFO - Validation samples: 329
+2025-03-12 18:04:35,916 - INFO - Test samples: 330
+2025-03-12 18:04:35,931 - INFO - Using device: mps
+2025-03-12 18:04:36,772 - INFO - Loss Function: SmoothL1Loss()
+2025-03-12 18:04:36,772 - INFO - Optimizer: AdamW (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.0005
+    maximize: False
+    weight_decay: 0.0001
+)
+2025-03-12 18:04:36,772 - INFO -  - Learning Rate: 0.0005
+2025-03-12 18:04:36,772 - INFO -  - Weight Decay: 0.0001
+2025-03-12 18:04:36,772 - INFO - Scheduler: ReduceLROnPlateau
+2025-03-12 18:04:36,772 - INFO -  - Mode: min
+2025-03-12 18:04:36,772 - INFO -  - Factor: 0.5
+2025-03-12 18:04:36,772 - INFO -  - Patience: 3
+2025-03-12 18:04:36,773 - INFO -  - Min LR: [1e-06]
+2025-03-12 18:05:18,166 - INFO - Epoch [1/100], Training Loss: 1971.6426, Validation Loss: 1937.5443, LR: 0.000500
+2025-03-12 18:06:00,464 - INFO - Epoch [2/100], Training Loss: 1872.6483, Validation Loss: 1776.7344, LR: 0.000500
+2025-03-12 18:06:42,110 - INFO - Epoch [3/100], Training Loss: 1632.3863, Validation Loss: 1446.5304, LR: 0.000500
+2025-03-12 18:07:23,529 - INFO - Epoch [4/100], Training Loss: 1198.8102, Validation Loss: 899.3314, LR: 0.000500
+2025-03-12 18:08:04,984 - INFO - Epoch [5/100], Training Loss: 527.4552, Validation Loss: 94.6757, LR: 0.000500
+2025-03-12 18:08:46,921 - INFO - Epoch [6/100], Training Loss: 24.2767, Validation Loss: 23.3248, LR: 0.000500
+2025-03-12 18:09:28,102 - INFO - Epoch [7/100], Training Loss: 20.7035, Validation Loss: 21.2272, LR: 0.000500
+2025-03-12 18:10:09,145 - INFO - Epoch [8/100], Training Loss: 20.5713, Validation Loss: 21.3639, LR: 0.000500
+2025-03-12 18:10:48,126 - INFO - Epoch [9/100], Training Loss: 41.2983, Validation Loss: 21.7086, LR: 0.000500
+2025-03-12 18:11:27,211 - INFO - Epoch [10/100], Training Loss: 20.4281, Validation Loss: 21.3367, LR: 0.000500
+2025-03-12 18:12:06,746 - INFO - Epoch [11/100], Training Loss: 20.1906, Validation Loss: 21.4303, LR: 0.000500
+2025-03-12 18:12:47,052 - INFO - Epoch [12/100], Training Loss: 20.1989, Validation Loss: 21.4587, LR: 0.000250
+2025-03-12 18:13:26,907 - INFO - Epoch [13/100], Training Loss: 20.0472, Validation Loss: 21.4857, LR: 0.000250
+2025-03-12 18:14:05,523 - INFO - Epoch [14/100], Training Loss: 20.1960, Validation Loss: 21.4067, LR: 0.000250
+2025-03-12 18:14:45,503 - INFO - Epoch [15/100], Training Loss: 20.0352, Validation Loss: 21.3089, LR: 0.000250
+2025-03-12 18:15:25,416 - INFO - Epoch [16/100], Training Loss: 20.0829, Validation Loss: 21.3566, LR: 0.000125
+2025-03-12 18:16:04,854 - INFO - Epoch [17/100], Training Loss: 19.9603, Validation Loss: 21.1315, LR: 0.000125
+2025-03-12 18:16:46,807 - INFO - Epoch [18/100], Training Loss: 19.8957, Validation Loss: 20.8691, LR: 0.000125
+2025-03-12 18:17:28,772 - INFO - Epoch [19/100], Training Loss: 22.7083, Validation Loss: 20.5879, LR: 0.000125
+2025-03-12 18:18:10,455 - INFO - Epoch [20/100], Training Loss: 26.9604, Validation Loss: 20.1168, LR: 0.000125
+2025-03-12 18:18:52,051 - INFO - Epoch [21/100], Training Loss: 26.5428, Validation Loss: 25.4766, LR: 0.000125
+2025-03-12 18:19:31,190 - INFO - Epoch [22/100], Training Loss: 18.1333, Validation Loss: 19.6275, LR: 0.000125
+2025-03-12 18:20:12,578 - INFO - Epoch [23/100], Training Loss: 17.2964, Validation Loss: 19.6685, LR: 0.000125
+2025-03-12 18:20:51,724 - INFO - Epoch [24/100], Training Loss: 17.1714, Validation Loss: 19.6757, LR: 0.000125
+2025-03-12 18:21:30,801 - INFO - Epoch [25/100], Training Loss: 16.5872, Validation Loss: 19.7489, LR: 0.000125
+2025-03-12 18:22:10,339 - INFO - Epoch [26/100], Training Loss: 21.6582, Validation Loss: 27.1587, LR: 0.000125
+2025-03-12 18:22:51,071 - INFO - Epoch [27/100], Training Loss: 19.5244, Validation Loss: 19.5812, LR: 0.000063
+2025-03-12 18:23:33,087 - INFO - Epoch [28/100], Training Loss: 17.4103, Validation Loss: 19.2298, LR: 0.000063
+2025-03-12 18:24:14,917 - INFO - Epoch [29/100], Training Loss: 17.2279, Validation Loss: 19.2010, LR: 0.000063
+2025-03-12 18:24:56,657 - INFO - Epoch [30/100], Training Loss: 17.0196, Validation Loss: 19.2397, LR: 0.000063
+2025-03-12 18:25:35,824 - INFO - Epoch [31/100], Training Loss: 16.9044, Validation Loss: 19.2738, LR: 0.000063
+2025-03-12 18:26:14,899 - INFO - Epoch [32/100], Training Loss: 15.4316, Validation Loss: 19.1969, LR: 0.000063
+2025-03-12 18:26:56,626 - INFO - Epoch [33/100], Training Loss: 15.2856, Validation Loss: 19.5089, LR: 0.000063
+2025-03-12 18:27:37,343 - INFO - Epoch [34/100], Training Loss: 15.1103, Validation Loss: 19.0512, LR: 0.000063
+2025-03-12 18:28:19,393 - INFO - Epoch [35/100], Training Loss: 14.8745, Validation Loss: 19.0646, LR: 0.000063
+2025-03-12 18:28:58,899 - INFO - Epoch [36/100], Training Loss: 14.7820, Validation Loss: 19.1190, LR: 0.000063
+2025-03-12 18:29:38,581 - INFO - Epoch [37/100], Training Loss: 15.5984, Validation Loss: 19.0273, LR: 0.000063
+2025-03-12 18:30:20,315 - INFO - Epoch [38/100], Training Loss: 15.2626, Validation Loss: 18.9665, LR: 0.000063
+2025-03-12 18:31:02,158 - INFO - Epoch [39/100], Training Loss: 14.3896, Validation Loss: 18.9524, LR: 0.000063
+2025-03-12 18:31:44,494 - INFO - Epoch [40/100], Training Loss: 15.2849, Validation Loss: 18.9123, LR: 0.000063
+2025-03-12 18:32:26,673 - INFO - Epoch [41/100], Training Loss: 14.4718, Validation Loss: 19.0702, LR: 0.000063
+2025-03-12 18:33:06,904 - INFO - Epoch [42/100], Training Loss: 14.2531, Validation Loss: 19.0870, LR: 0.000063
+2025-03-12 18:33:48,179 - INFO - Epoch [43/100], Training Loss: 14.4610, Validation Loss: 18.9346, LR: 0.000063
+2025-03-12 18:34:29,390 - INFO - Epoch [44/100], Training Loss: 14.2100, Validation Loss: 19.0783, LR: 0.000063
+2025-03-12 18:35:10,516 - INFO - Epoch [45/100], Training Loss: 14.3188, Validation Loss: 18.9441, LR: 0.000031
+2025-03-12 18:35:51,484 - INFO - Epoch [46/100], Training Loss: 13.8522, Validation Loss: 18.5856, LR: 0.000031
+2025-03-12 18:36:33,575 - INFO - Epoch [47/100], Training Loss: 13.7819, Validation Loss: 18.9841, LR: 0.000031
+2025-03-12 18:37:14,261 - INFO - Epoch [48/100], Training Loss: 14.2514, Validation Loss: 18.5249, LR: 0.000031
+2025-03-12 18:37:56,689 - INFO - Epoch [49/100], Training Loss: 13.6268, Validation Loss: 18.4597, LR: 0.000031
+2025-03-12 18:38:38,574 - INFO - Epoch [50/100], Training Loss: 15.0097, Validation Loss: 18.5544, LR: 0.000031
+2025-03-12 18:39:17,973 - INFO - Epoch [51/100], Training Loss: 13.9793, Validation Loss: 18.5035, LR: 0.000031
+2025-03-12 18:39:57,325 - INFO - Epoch [52/100], Training Loss: 13.3378, Validation Loss: 18.6574, LR: 0.000031
+2025-03-12 18:40:37,206 - INFO - Epoch [53/100], Training Loss: 13.4734, Validation Loss: 18.6232, LR: 0.000031
+2025-03-12 18:41:18,034 - INFO - Epoch [54/100], Training Loss: 13.4491, Validation Loss: 18.6663, LR: 0.000016
+2025-03-12 18:41:58,568 - INFO - Epoch [55/100], Training Loss: 13.1922, Validation Loss: 18.7113, LR: 0.000016
+2025-03-12 18:42:39,149 - INFO - Epoch [56/100], Training Loss: 13.7506, Validation Loss: 18.9494, LR: 0.000016
+2025-03-12 18:43:19,717 - INFO - Epoch [57/100], Training Loss: 13.1928, Validation Loss: 18.5675, LR: 0.000016
+2025-03-12 18:44:00,469 - INFO - Epoch [58/100], Training Loss: 13.7428, Validation Loss: 18.7548, LR: 0.000008
+2025-03-12 18:44:41,480 - INFO - Epoch [59/100], Training Loss: 13.8147, Validation Loss: 18.7924, LR: 0.000008
+2025-03-12 18:44:41,481 - INFO - Early stopping triggered.
+2025-03-12 18:44:45,836 - INFO - Final Test Loss: 19.6032
